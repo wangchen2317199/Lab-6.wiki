@@ -13,3 +13,4 @@ None.
 A application on the Android device, the first page is a signup page with name, user name, Email and password. The user can choose their image with the camera or gallery. And the second page is a map page which will show the map with the image user uploaded in the signup page at their current location.
 
 # Screen shot:
+https://github.com/wangchen2317199/Lab-6/tree/master/Screenshots
