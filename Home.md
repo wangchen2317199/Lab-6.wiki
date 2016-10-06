@@ -14,3 +14,9 @@ A application on the Android device, the first page is a signup page with name, 
 
 # Screen shot:
 https://github.com/wangchen2317199/Lab-6/tree/master/Screenshots
+![SignUpPage1](https://github.com/wangchen2317199/Lab-6/blob/master/Screenshots/SignUpPage1.png)
+![SignUpPage2](https://github.com/wangchen2317199/Lab-6/blob/master/Screenshots/SignUpPage2.png)
+![TakephotowithCamera](https://github.com/wangchen2317199/Lab-6/blob/master/Screenshots/TakephotowithCamera.png)
+![Gallery](https://github.com/wangchen2317199/Lab-6/blob/master/Screenshots/Gallery.png)
+![SignupPageWithImage](https://github.com/wangchen2317199/Lab-6/blob/master/Screenshots/SignupPageWithImage.png)
+![MapActivity](https://github.com/wangchen2317199/Lab-6/blob/master/Screenshots/MapActivity.png)
